@@ -8,7 +8,7 @@ Firmware personalizado para **Pioneer CDJ-850 (MAIN v1.13)** basado en el proyec
 
 El binario listo para instalar en pendrive FAT32 se encuentra en:
 
-- [`releases/CDJ850_Xone92_v2_AudioOpt_Claudio/C850MAIN.UPD`](releases/CDJ850_Xone92_v2_AudioOpt_Claudio/C850MAIN.UPD) (`2,264,137` bytes)
+- [`releases/CDJ850_Xone92_v2_AudioOpt_Randy/C850MAIN.UPD`](releases/CDJ850_Xone92_v2_AudioOpt_Randy/C850MAIN.UPD) (`2,264,137` bytes)
 - **SHA-256:** `580AAF2169793228B4D0CD7478BD50EDEF70354FB807EBFD672A75F259ADC2C9`
 
 ---
